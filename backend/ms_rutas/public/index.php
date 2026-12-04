@@ -6,6 +6,7 @@ use Slim\Factory\AppFactory;
 
 require __DIR__ . '/../vendor/autoload.php';
 require __DIR__ . '/../app/Base/database.php';
+date_default_timezone_set('America/Bogota');
 
 $app = AppFactory::create();
 
